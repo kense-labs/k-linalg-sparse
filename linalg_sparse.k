@@ -13,7 +13,7 @@ fn multiply_sparse(ptr: const i64[:], cols: const i64[:], values: const f64[:], 
         if start < 0 || end < start || end > cols.len { return 2; }
         var last = -1;
         for j in end - start {
-            let col = cols[start + j]; if col <= last || col >= width { return 2; } last = col;
+            let col = cols[start + j]; if col < 0 || col <= last || col >= width { return 2; } last = col;
         }
     }
     for x in values { if !is_finite(x) { return 3; } }
