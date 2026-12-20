@@ -1,6 +1,6 @@
 package {
     name = "linalg_sparse"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K1602 K 稀疏矩阵操作 (科学计算与智能 / 线性代数)"
